@@ -1,3 +1,3 @@
-如果您在使用【南北球會】應用中有疑問，請通過nbqh@navientlogin.net聯系我们
+If you have questions about using the North-South Club, please contact us at nbqh@navientlogin.net
 
-聯系地址：臺中市南屯區大進街329號 ，聯系人：張寧
+Contact address: 1940 Kenwood Place, Plantation, Florida. Contact: Jordan Garrison
